@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cerespestcontrol.com/sitemap.xml
